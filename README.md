@@ -2,6 +2,7 @@
 
 **Good Things, Thoughtfully Made and Chosen.**  
 *Professional Knowledge, Made Practical — Turning industry logic and analytical methods into clear, reusable tools.*
+<img width="2752" height="1536" alt="Gemini_Generated_Image_nayw6pnayw6pnayw" src="https://github.com/user-attachments/assets/b70b5c71-dac4-464c-8563-d7380a2fa624" />
 
 ---
 
