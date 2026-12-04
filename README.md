@@ -111,9 +111,9 @@ That background is not meant as a shortcut to trust—it simply explains the hab
 We see product work as an ongoing partnership with the people who use our tools in real environments. Here is where to explore further:
 
 * **Browse Tools by Working Area** → [Business Decision Toolbox (Central Directory)](https://github.com/HyVoid/business-decision-toolbox)
-* **Explore Store & Free Collection** → [Theseus Workshop on Gumroad](https://theseusworkshop.gumroad.com/)
+* **Explore Store & Free Collection** → [Theseus Workshop website](https://theseusworkshop.com/)
 * **Share Scenarios, Questions, or Ideas** → [Community Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions)
-* **Brand Website** → [theseusworkshop.com](https://theseusworkshop.com/)
+* **Insight journal** → [blog.theseusworkshop.com](https://blog.theseusworkshop.com/)
 
 ---
 
