@@ -2,7 +2,7 @@
 
 **Good Things, Thoughtfully Made and Chosen.**  
 *Curious about many things. Careful about everything we put our name on.*
-<img width="2752" height="1536" alt="Gemini_Generated_Image_nayw6pnayw6pnayw" src="https://github.com/user-attachments/assets/b70b5c71-dac4-464c-8563-d7380a2fa624" />
+<img width="1672" height="941" alt="Theseus Workshop_ Built for What’s Next" src="https://github.com/user-attachments/assets/68f63031-c475-4f88-a9a5-13b39d16b776" />
 
 ---
 
