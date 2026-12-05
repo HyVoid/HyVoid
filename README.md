@@ -119,4 +119,4 @@ We see product work as an ongoing partnership with the people who use our tools 
 
 **Theseus Workshop**  
 *Stay Curious. Choose Thoughtfully. Deliver Reliably.*  
-*Practical Tools. Clear Decisions. Less Repetitive Work.*
+*Clearer Choices. Steadier Ground. Freer Days.*
