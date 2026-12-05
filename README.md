@@ -100,7 +100,7 @@ When a problem calls for multi-department real-time enterprise systems, physical
 
 The thinking behind Theseus Workshop grew out of more than a decade of solving analytical and operational problems across different industries—not from spreadsheet development alone.
 
-Founded in October 2024 by **Yu Hong (Alex)**, the workshop draws on prior work spanning retail sales analytics and audit at **PwC**, quantitative classification models and investment strategy at **JLL**, business transformation, data governance, restructuring, and operational scaling across banking, tourism, construction, hospitality, and public-sector projects at **KPMG**, as well as hands-on multi-region e-commerce and supply chain operations.
+Founded in October 2024 by [**Yu Hong (Alex)**](https://www.linkedin.com/in/alex-yuhong/), the workshop draws on prior work spanning retail sales analytics and audit at **PwC**, quantitative classification models and investment strategy at **JLL**, business transformation, data governance, restructuring, and operational scaling across banking, tourism, construction, hospitality, and public-sector projects at **KPMG**, as well as hands-on multi-region e-commerce and supply chain operations.
 
 That background is not meant as a shortcut to trust—it simply explains the habits behind our work: researching across fields, respecting real operational constraints, and testing whether an analytical method actually holds up outside a slide deck. Our aim is for Theseus Workshop to grow independently and earn trust through the clarity and reliability of every tool we deliver.
 
@@ -119,4 +119,4 @@ We see product work as an ongoing partnership with the people who use our tools 
 
 **Theseus Workshop**  
 *Stay Curious. Choose Thoughtfully. Deliver Reliably.*  
-*Clearer Choices. Steadier Ground. Freer Days.*
+*A useful tool helps you handle today's decision. A dependable workshop helps you build a steadier, freer way of working and living—where clear choices replace guesswork, solid work brings quiet pride, and you get more of your time back for what truly matters.*
